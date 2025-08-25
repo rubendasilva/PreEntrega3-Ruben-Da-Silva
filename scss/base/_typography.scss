@@ -1,0 +1,13 @@
+@use "../variables" as *;
+@use "../mixins" as mixins;
+
+body {
+    font-family: $font-base;
+    color: $color-text;
+    background: $color-bg;
+    line-height: 1.5;
+}
+
+.sr-only {
+    @include mixins.sr-only;
+}

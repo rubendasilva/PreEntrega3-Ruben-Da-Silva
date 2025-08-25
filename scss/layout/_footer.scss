@@ -1,0 +1,54 @@
+@use "../variables" as *;
+
+.footer {
+    margin-top: $space-6;
+    padding: $space-5 0;
+    background: $color-surface;
+    border-top: 1px solid $color-border;
+
+    .footer-navigation {
+        list-style: none;
+        display: flex;
+        gap: $space-4;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: $space-3;
+        padding: 0;
+
+        a {
+            color: $color-muted;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .text-footer-box {
+        text-align: center;
+        font-size: .95rem;
+        opacity: .9;
+    }
+
+    .footer-media-logo {
+        display: flex;
+        gap: $space-3;
+        justify-content: center;
+        margin: $space-3 0;
+    }
+
+    .logo-contact {
+        width: 28px;
+        height: 28px;
+        display: block;
+    }
+
+    .logo img {
+        height: 48px;
+        width: auto;
+        display: block;
+        margin: $space-2 auto 0;
+    }
+}

@@ -1,0 +1,21 @@
+@use "../variables" as *;
+
+.main-nav {
+    list-style: none;
+    display: flex;
+    gap: $space-4;
+    flex-wrap: wrap;
+
+    a {
+        display: inline-block;
+        padding: $space-2 $space-3;
+        border-radius: 10px;
+        color: $color-muted;
+        text-decoration: none;
+        font-weight: 600;
+
+        &:hover {
+            background: #f2f2f2;
+        }
+    }
+}

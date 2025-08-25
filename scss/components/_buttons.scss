@@ -1,0 +1,18 @@
+@use "../variables" as *;
+
+.cta {
+    display: inline-block;
+    margin-top: $space-2;
+    padding: 10px $space-4;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    background: $color-primary-strong;
+    color: #fff;
+    transition: transform .12s ease, filter .12s ease;
+
+    &:hover {
+        filter: brightness(1.05);
+        transform: translateY(-1px);
+    }
+}
