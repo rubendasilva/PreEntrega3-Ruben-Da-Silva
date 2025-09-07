@@ -1,5 +1,5 @@
+/* Build SASS - Proyecto Ruben Da Silva */
 @use "legacy";
-
 @use "variables";
 @use "mixins";
 @use "base/reset";
@@ -7,8 +7,10 @@
 @use "layout/header";
 @use "layout/nav";
 @use "layout/footer";
+@use "layout/grid";
 @use "components/buttons";
 @use "components/cards";
+@use "components/animations";
 @use "pages/home";
 @use "pages/tour";
 @use "pages/about";

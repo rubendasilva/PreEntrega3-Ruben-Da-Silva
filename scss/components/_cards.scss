@@ -6,38 +6,61 @@
   margin: $space-6 auto;
   padding: 0 $space-4;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: $space-5;
+  grid-template-columns: repeat(3, 1fr);
+
+  @media (max-width: $bp-lg) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
 
   article {
     background: #ffffffcc;
     backdrop-filter: blur(3px);
     border: 1px solid $color-border;
     border-radius: 16px;
+    overflow: hidden;
     padding: $space-4;
-    transition: transform .15s ease, box-shadow .15s ease;
+    @include card(16px);
 
     &:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+    }
+
+    h3 {
+      margin: 0 0 $space-2;
+      font-weight: 700;
+      color: $color-text;
+    }
+
+    p {
+      margin: 0 0 $space-2;
+      color: $color-muted;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: $space-2;
+      padding: .6rem .9rem;
+      border: 1px solid $color-border;
+      border-radius: 10px;
+      text-decoration: none;
+      color: $color-text;
+
+      &:hover {
+        border-color: $color-primary-strong;
+        box-shadow: 0 0 0 .25rem rgba(124, 58, 237, .25);
+      }
     }
   }
-}
-
-.h2-card {
-  font-size: 1.25rem;
-  margin: $space-3 0 $space-2;
-  text-align: center;
-}
-
-.fw-500 {
-  font-weight: 500;
 }
 
 .img-cards-main {
   display: block;
   width: 100%;
-  max-width: 520px;
   height: auto;
   margin: 0 auto;
   border-radius: 12px;

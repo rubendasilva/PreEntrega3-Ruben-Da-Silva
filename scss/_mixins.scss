@@ -44,3 +44,9 @@
   clip: rect(0, 0, 0, 0);
   border: 0;
 }
+
+@mixin card($radius: 12px) {
+  border-radius: $radius;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+  transition: transform .2s ease;
+}

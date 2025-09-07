@@ -11,3 +11,19 @@ body {
 .sr-only {
     @include mixins.sr-only;
 }
+
+.u-fw-300 {
+    font-weight: 300;
+}
+
+.u-fw-400 {
+    font-weight: 400;
+}
+
+.u-fw-700 {
+    font-weight: 700;
+}
+
+.u-underline {
+    text-decoration: underline;
+}

@@ -1033,20 +1033,6 @@ header .logo img {
   object-fit: cover;
 }
 
-.banner {
-  max-width: 1200px;
-  margin: 24px auto;
-  padding: 0 16px;
-  text-align: center;
-}
-.banner video,
-.banner img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  margin: 0 auto 12px;
-}
-
 /* específico de tour (si aplica) */
 /* específico de about (si aplica) */
 /* específico de contact (si aplica) */
