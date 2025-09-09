@@ -1,0 +1,8 @@
+.home {
+    display: block;
+}
+
+.home .cards-main {
+    grid-column: 1 / -1;
+    width: 100%;
+}

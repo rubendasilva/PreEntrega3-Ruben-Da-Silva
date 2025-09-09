@@ -1,28 +1,28 @@
 @use "../variables" as *;
 
 .footer {
-    margin-top: $space-6;
-    padding: $space-5 0;
-    background: $color-surface;
-    border-top: 1px solid $color-border;
+    padding: 1rem 1rem;
+    background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+    color: #fff;
+    border-radius: 5px;
 
     .footer-navigation {
         list-style: none;
         display: flex;
-        gap: $space-4;
+        gap: $space-3;
         justify-content: center;
         flex-wrap: wrap;
         margin-bottom: $space-3;
         padding: 0;
 
         a {
-            color: $color-muted;
+            color: #fff;
             text-decoration: none;
             font-weight: 600;
         }
 
         a:hover {
-            text-decoration: underline;
+            color: #ddd;
         }
     }
 

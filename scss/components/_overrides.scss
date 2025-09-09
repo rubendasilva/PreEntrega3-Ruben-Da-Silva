@@ -1,0 +1,20 @@
+@use "../variables" as *;
+
+main {
+    display: block !important;
+}
+
+.cards-main {
+    width: 100%;
+    margin: $space-6 auto;
+    padding: 0 $space-4;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-4;
+}
+
+@media (max-width: 900px) {
+    .cards-main {
+        grid-template-columns: 1fr;
+    }
+}

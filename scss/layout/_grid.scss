@@ -1,7 +1,13 @@
 @use "../variables" as *;
 
+main {
+    display: block !important;
+    width: 100%;
+    padding: 10px;
+}
+
 .container {
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 0 $space-4;
 }

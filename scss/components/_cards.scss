@@ -1,68 +1,79 @@
 @use "../variables" as *;
 @use "../mixins" as *;
 
-.cards-main {
-  max-width: 1200px;
+main .cards-main {
+  width: 100%;
   margin: $space-6 auto;
   padding: 0 $space-4;
-  display: grid;
-  gap: $space-5;
-  grid-template-columns: repeat(3, 1fr);
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-4;
+}
 
-  @media (max-width: $bp-lg) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @media (max-width: 600px) {
+@media (max-width: 900px) {
+  main .cards-main {
     grid-template-columns: 1fr;
-  }
-
-  article {
-    background: #ffffffcc;
-    backdrop-filter: blur(3px);
-    border: 1px solid $color-border;
-    border-radius: 16px;
-    overflow: hidden;
-    padding: $space-4;
-    @include card(16px);
-
-    &:hover {
-      transform: translateY(-2px);
-    }
-
-    h3 {
-      margin: 0 0 $space-2;
-      font-weight: 700;
-      color: $color-text;
-    }
-
-    p {
-      margin: 0 0 $space-2;
-      color: $color-muted;
-    }
-
-    a {
-      display: inline-block;
-      margin-top: $space-2;
-      padding: .6rem .9rem;
-      border: 1px solid $color-border;
-      border-radius: 10px;
-      text-decoration: none;
-      color: $color-text;
-
-      &:hover {
-        border-color: $color-primary-strong;
-        box-shadow: 0 0 0 .25rem rgba(124, 58, 237, .25);
-      }
-    }
   }
 }
 
-.img-cards-main {
+main .cards-main article {
+  background-image: url('../assets/images/background-text.jpg');
+  backdrop-filter: blur(3px);
+  border: 1px solid black;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: $space-4;
+  @include card(16px);
+  animation: fadeUp .5s ease both;
+}
+
+main .cards-main article:hover {
+  transform: translateY(-2px);
+}
+
+main .cards-main article h3 {
+  margin: 0 0 $space-2;
+  font-weight: 700;
+  color: $color-text;
+}
+
+main .cards-main article p {
+  margin: 0 0 $space-2;
+  color: $color-muted;
+}
+
+main .cards-main article a {
+  display: inline-block;
+  margin-top: $space-2;
+  padding: .6rem .9rem;
+  border: 1px solid $color-border;
+  border-radius: 10px;
+  text-decoration: none;
+  color: $color-text;
+}
+
+main .cards-main article a:hover {
+  border-color: $color-primary-strong;
+  box-shadow: 0 0 0 .25rem rgba(124, 58, 237, .25);
+}
+
+main .cards-main .img-cards-main {
   display: block;
   width: 100%;
-  height: auto;
-  margin: 0 auto;
-  border-radius: 12px;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  border-radius: 12px;
+}
+
+main {
+  display: block !important;
+}
+
+.cards-main {
+  display: grid !important;
+}
+
+.cards-main>article {
+  width: auto !important;
+  flex: initial !important;
 }
